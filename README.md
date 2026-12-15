@@ -1,1 +1,153 @@
-writing{variant="document" id="62841"}   <h1 align="center">   ✦ Hey there! I'm Jahnavi Mogarala ✦ </h1>  <h3 align="center">   🎀 Computer Science Student | Aspiring Software Developer | Creative Tech Enthusiast </h3>  <p align="center">   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="100%" alt="Aesthetic developer banner"/> </p>  <p align="center">   <img src="https://readme-typing-svg.herokuapp.com?font=Playfair+Display&weight=500&size=22&pause=1000&color=FF80AB&center=true&vCenter=true&width=600&lines=Turning+ideas+into+interactive+experiences+%E2%9C%A8;Learning+%2C+Building+%26+Growing+%F0%9F%8C%B7;Code+with+creativity+%F0%9F%92%BB;A+little+logic+and+a+lot+of+imagination+%F0%9F%8E%80" alt="Typing SVG"/> </p>  ---  ## 🎀 A Little About Me  Hey! I'm **Jahnavi Mogarala**, a Computer Science student who loves exploring technology, building creative projects, and turning ideas into functional digital experiences.  - 🌷 Currently pursuing B.Tech in Computer Science. - 💻 Interested in Full Stack Development and Artificial Intelligence. - ✨ Love creating interactive, user-friendly web applications. - 🧠 Exploring Data Structures, Algorithms and problem-solving. - 🌱 Constantly learning new technologies and improving my skills. - 📍 Hyderabad, Telangana, India. - 💌 Believe in learning by building and growing one commit at a time.  > "Dream in pixels, think in algorithms, and build with purpose." ♡  ---  ## 🖥️ My Creative Coding Space  <picture>   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/pixel-room?username=jahnavi-mogarala&mode=dark&v=2026-12-15"/>   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=jahnavi-mogarala&mode=light&v=2026-12-15"/>   <img src="https://www.gitskins.com/api/section/pixel-room?username=jahnavi-mogarala&mode=dark&v=2026-12-15" width="100%" alt="Jahnavi's pixel coding room"/> </picture>  ---  ## 🛠️ My Tech Universe  ### 💗 Programming Languages  <p align="center">   <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,typescript,c,php&theme=light" /> </p>  ### 🌸 Frontend Development  <p align="center">   <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=light" /> </p>  ### 💜 Backend Development  <p align="center">   <img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" /> </p>  ### 🗄️ Databases  <p align="center">   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=light" /> </p>  ### ⚙️ Tools & Technologies  <p align="center">   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vite&theme=light" /> </p>  ---  ## ✨ Featured Projects  A few things I've been building and exploring:  | Project | Description | |---|---| | 🎓 [Jahnavi Portfolio](https://github.com/Jahnavi-Mogarala/Jahnavi-Portfolio) | My personal developer portfolio. | | 📝 [JKUAD Assignment Portal](https://github.com/Jahnavi-Mogarala/JKUAD-ONLINE-ASSIGNMENT-SYSTEM-DBMS) | An online assignment management platform. | | 🎟️ [Ticket Booking System](https://github.com/Jahnavi-Mogarala/Ticket-Booking-System) | A ticket booking application. | | 🤖 [AI Recruitment Intelligence Platform](https://github.com/Jahnavi-Mogarala/AI-Recruitment-Intelligence-Platform) | An AI-focused recruitment project. | | 🧠 [AI Interview Coach](https://github.com/Jahnavi-Mogarala/AI-Interview-Coach) | An AI-based interview preparation project. | | 📊 [JC Market Intelligence Engine](https://github.com/Jahnavi-Mogarala/JC-Market-Intelligence-Engine) | A market intelligence project. |  ---  ## 📊 My GitHub Universe  <p align="center">   <img width="49%" src="https://www.gitskins.com/api/section/stats?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="GitHub Statistics"/>   <img width="49%" src="https://streak-stats.demolab.com/?user=jahnavi-mogarala&theme=radical&hide_border=true&background=0D1117&ring=FF80AB&fire=FF80AB&currStreakLabel=FF80AB" alt="GitHub Streak"/> </p>  ### 🌷 Most Used Languages  <p align="center">   <img src="https://www.gitskins.com/api/section/stack?username=jahnavi-mogarala&theme=github-dark&mode=dark" width="75%" alt="Most used languages"/> </p>  ### 💫 My Coding Journey  <p align="center">   <img src="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" width="100%" alt="GitHub contribution heatmap"/> </p>  ---  ## 🏆 Little Achievements  <p align="center">   <img src="https://github-profile-trophy.vercel.app/?username=Jahnavi-Mogarala&theme=dracula&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies"/> </p>  ---  ## 🌐 Let's Connect!  <p align="center">   <a href="https://github.com/Jahnavi-Mogarala">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>   </a>   <a href="https://www.linkedin.com/in/mogarala-jahnavi-511b77257">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>   </a>   <a href="https://x.com/MogaralaJahnavi">     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>   </a>   <a href="https://jahnavi-mogarala.github.io/Jahnavi-Portfolio/">     <img src="https://img.shields.io/badge/Portfolio-FF80AB?style=for-the-badge&logo=googlechrome&logoColor=white"/>   </a> </p>  ---  <p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer"/> </p>  <h3 align="center">   ♡ Thanks for visiting my little corner of GitHub! ♡ </h3>  <p align="center">   <i>Keep creating. Keep exploring. Keep blooming. 🌷</i> </p>  <p align="center">   <sub>Made with 💗 and a little bit of code by Jahnavi Mogarala</sub> </p>
+**
+<h1 align="center">☾ Hey, I'm Jahnavi Mogarala!</h1>
+
+<h3 align="center">Computer Science Student | Developer | Creative Thinker</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B2D,50:344D68,100:9B8064&height=150&section=header&text=Code%20%26%20Create&fontSize=36&fontColor=F5EBDD&fontAlignY=40"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=19&pause=1200&color=C6A77B&center=true&vCenter=true&width=550&lines=Building+one+project+at+a+time+%E2%98%81;Learning+something+new+every+day+%E2%9C%A8;Late+night+ideas%2C+big+dreams+%F0%9F%8C%99;Progress%2C+not+perfection."/>
+</p>
+
+---
+
+## 🌙 About Me
+
+Hey! I'm **Jahnavi**, a Computer Science student passionate about technology, creativity and problem-solving.
+
+- 🎓 B.Tech Computer Science Student
+- 💻 Interested in Full Stack Development
+- 🤖 Exploring Artificial Intelligence
+- 🧠 Learning Data Structures and Algorithms
+- 🌱 Building projects and learning new technologies
+- 📍 Hyderabad, India
+
+> "Little steps every day lead to big changes." ✨
+
+---
+
+## 🖥️ My Digital Workspace
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=jahnavi-mogarala&mode=dark&v=2026-12-15" width="100%" alt="My developer workspace"/>
+</p>
+
+---
+
+## ⚙️ Tech Stack
+
+### Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,c,php&theme=dark"/>
+</p>
+
+### Frontend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark"/>
+</p>
+
+### Backend & Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb,sqlite&theme=dark"/>
+</p>
+
+### Tools & Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vite&theme=dark"/>
+</p>
+
+---
+
+## 💻 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🎓 [Personal Portfolio](https://github.com/Jahnavi-Mogarala/Jahnavi-Portfolio) | My personal developer portfolio |
+| 📝 [JKUAD Assignment Portal](https://github.com/Jahnavi-Mogarala/JKUAD-ONLINE-ASSIGNMENT-SYSTEM-DBMS) | Online assignment management |
+| 🎟️ [Ticket Booking System](https://github.com/Jahnavi-Mogarala/Ticket-Booking-System) | Ticket booking application |
+| 🤖 [AI Recruitment Intelligence](https://github.com/Jahnavi-Mogarala/AI-Recruitment-Intelligence-Platform) | AI-based recruitment project |
+| 🧠 [AI Interview Coach](https://github.com/Jahnavi-Mogarala/AI-Interview-Coach) | AI-powered interview preparation |
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://www.gitskins.com/api/section/stats?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="GitHub statistics"/>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Jahnavi-Mogarala&theme=nightowl&hide_border=true" alt="GitHub streak"/>
+</p>
+
+### 🌐 Most Used Languages
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=jahnavi-mogarala&theme=github-dark&mode=dark" width="75%" alt="Language statistics"/>
+</p>
+
+### ⭐ Contribution Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" width="100%" alt="Contribution heatmap"/>
+</p>
+
+---
+
+## ☕ Beyond the Screen
+
+- 📚 Learning and exploring new concepts
+- 🎧 Music and creative inspiration
+- ☕ Coffee and late-night coding
+- 📝 Planning goals and organizing ideas
+- 🌌 Finding inspiration in little things
+
+---
+
+## 🕯️ Notes to Self
+
+<p align="center">
+  <b>DISCIPLINE TODAY, FREEDOM TOMORROW.</b>
+</p>
+
+<p align="center">
+  ☁️ Progress, not perfection.<br/>
+  ⭐ Small steps still count.<br/>
+  📖 Trust the process.<br/>
+  ☕ It's okay to have slow days.<br/>
+  💻 One day, all these late nights will pay off.
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Jahnavi-Mogarala">
+    <img src="https://img.shields.io/badge/GitHub-17263C?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mogarala-jahnavi-511b77257">
+    <img src="https://img.shields.io/badge/LinkedIn-526B82?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://jahnavi-mogarala.github.io/Jahnavi-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-A58B70?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://x.com/MogaralaJahnavi">
+    <img src="https://img.shields.io/badge/X-263B57?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>"Stay curious. Keep building. Take your time."</i>
+</p>
+
+<p align="center">
+  ☾ ✦ Made with coffee, curiosity and code. ✦ ☾
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B2D,50:344D68,100:9B8064&height=100&section=footer"/>
+</p>**
