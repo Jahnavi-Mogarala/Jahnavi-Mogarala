@@ -1,9 +1,4 @@
 
-<p align="center">
-  <img src="./assets/girl-coding.webp"
-       alt="Jahnavi's Cozy Night Coding Setup"
-       width="100%" />
-</p>
 <h1 align="center">
   Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" /> 
   I'm Jahnavi Mogarala
@@ -16,6 +11,11 @@
   <img src="https://streak-stats.demolab.com/?user=jahnavi-mogarala&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jahnavi-mogarala's GitHub Streak" width="49%" />
 </p>
 
+<p align="center">
+  <img src="./assets/girl-coding.webp"
+       alt="Jahnavi's Cozy Night Coding Setup"
+       width="100%" />
+</p>
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
