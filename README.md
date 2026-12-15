@@ -1,9 +1,4 @@
-
-<p align="center">
-  <img src="./assets/girl-coding.png"
-       alt="Jahnavi's Cozy Night Coding Setup"
-       width="100%" />
-</p>
+<img src="https://raw.githubusercontent.com/Jahnavi-Mogarala/Jahnavi-Mogarala/main/assets/girl-coding.png" width="100%" />
 
 <h1 align="center">
   Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" />
