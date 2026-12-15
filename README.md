@@ -1,135 +1,65 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Jahnavi Mogarala</h1>
 
-<h1 align="center">𐙚 Hi, I'm Jahnavi Mogarala!</h1>
 
-<h3 align="center">Computer Science Student · Developer · Dreamer ♡</h3>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20,24,30&height=100&section=header&text=Code%20%7C%20Create%20%7C%20Grow&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=19&pause=1200&color=7B9CCB&center=true&vCenter=true&width=500&lines=Building+dreams+one+commit+at+a+time+%E2%9C%A8;Learning+something+new+every+day+%F0%9F%8C%B7;Discipline+today%2C+freedom+tomorrow+%F0%9F%92%99" />
-</p>
-
----
-
-## 🌷 A Little About Me
-
-Hello! I'm **Jahnavi**, a Computer Science student who loves learning, creating and exploring the world of technology.
-
-- 🎓 B.Tech Computer Science Student
-- 💻 Interested in Full Stack Development
-- 🤖 Exploring Artificial Intelligence
-- 🧠 Learning DSA and problem-solving
-- 🌱 Growing through projects and new experiences
-- 📍 Hyderabad, India
-
-> ✨ Same human, brighter days ahead.  
-> One step at a time, one commit at a time.
-
----
-
-## 💻 My Tech Toolbox
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,c,php&theme=light"/>
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=light"/>
-</p>
-
-**Backend & Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb,sqlite&theme=light"/>
-</p>
-
-**Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker&theme=light"/>
-</p>
-
----
-
-## ✨ Things I've Built
-
-| Project | Description |
-|---|---|
-| 🎓 [Portfolio](https://github.com/Jahnavi-Mogarala/Jahnavi-Portfolio) | My personal portfolio |
-| 📝 [JKUAD Assignment Portal](https://github.com/Jahnavi-Mogarala/JKUAD-ONLINE-ASSIGNMENT-SYSTEM-DBMS) | Assignment management system |
-| 🎟️ [Ticket Booking System](https://github.com/Jahnavi-Mogarala/Ticket-Booking-System) | Ticket booking project |
-| 🤖 [AI Recruitment Intelligence](https://github.com/Jahnavi-Mogarala/AI-Recruitment-Intelligence-Platform) | AI-based recruitment project |
-| 🧠 [AI Interview Coach](https://github.com/Jahnavi-Mogarala/AI-Interview-Coach) | Interview preparation project |
-
----
-
-## 📊 My GitHub Garden
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Jahnavi-Mogarala&show_icons=true&theme=default&title_color=6686B5&icon_color=6686B5&text_color=53657D&bg_color=FFFDF7&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jahnavi-Mogarala&theme=default&background=FFFDF7&ring=6686B5&fire=E9A2A2&currStreakLabel=6686B5&hide_border=true"/>
+  <img src="https://www.gitskins.com/api/section/stats?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="jahnavi-mogarala's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=jahnavi-mogarala&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jahnavi-mogarala's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahnavi-Mogarala&layout=compact&theme=default&title_color=6686B5&text_color=53657D&bg_color=FFFDF7&hide_border=true"/>
+  <img src="https://www.gitskins.com/api/section/stack?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-
----
-
-## 🧸 A Little Reminder
-
 <p align="center">
-  <img src="https://placehold.co/600x180/FFF0E8/39536D?text=Discipline+Today%2C+Freedom+Tomorrow&font=playfair-display" width="90%" alt="Discipline today, freedom tomorrow"/>
+  <img src="https://www.gitskins.com/api/section/stats?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="Jahnavi Mogarala's GitHub Trophies" />
 </p>
-
 <p align="center">
-  ☁️ Progress, not perfection.<br/>
-  🌷 Small steps still count.<br/>
-  💙 Focus on becoming better than yesterday.<br/>
-  ⭐ One day, all these late nights will pay off.
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="jahnavi-mogarala's Activity Graph" />
 </p>
 
----
 
-## ☕ Beyond the Screen
 
-- 📖 Learning something new
-- 🎧 Music and creative inspiration
-- 🌿 Taking breaks and recharging
-- ✏️ Planning, dreaming and setting goals
-- 💻 Turning ideas into reality
 
----
+## 🛠️ Languages & Tools
 
-## 💌 Find Me Here
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <a href="https://github.com/Jahnavi-Mogarala">
-    <img src="https://img.shields.io/badge/GitHub-263B57?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/mogarala-jahnavi-511b77257">
-    <img src="https://img.shields.io/badge/LinkedIn-6686B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://jahnavi-mogarala.github.io/Jahnavi-Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-D9A0A0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="https://x.com/MogaralaJahnavi">
-    <img src="https://img.shields.io/badge/X-263B57?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-</p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <i>"Good ideas happen offline. Great things happen when you bring them to life."</i>
-</p>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<h3 align="center">Thanks for stopping by! 🌷</h3>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">Made with ♡, coffee and countless lines of code.</p>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" />
+</picture>
+
+
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>Jahnavi Mogarala · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
