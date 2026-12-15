@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="./assets/girl-coding.webp"
+       alt="Jahnavi's Cozy Night Coding Setup"
+       width="100%" />
+</p>
 <h1 align="center">
   Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" /> 
   I'm Jahnavi Mogarala
