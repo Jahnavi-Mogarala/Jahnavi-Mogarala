@@ -1,153 +1,135 @@
-**
-<h1 align="center">☾ Hey, I'm Jahnavi Mogarala!</h1>
 
-<h3 align="center">Computer Science Student | Developer | Creative Thinker</h3>
+<h1 align="center">𐙚 Hi, I'm Jahnavi Mogarala!</h1>
+
+<h3 align="center">Computer Science Student · Developer · Dreamer ♡</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B2D,50:344D68,100:9B8064&height=150&section=header&text=Code%20%26%20Create&fontSize=36&fontColor=F5EBDD&fontAlignY=40"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20,24,30&height=100&section=header&text=Code%20%7C%20Create%20%7C%20Grow&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=19&pause=1200&color=C6A77B&center=true&vCenter=true&width=550&lines=Building+one+project+at+a+time+%E2%98%81;Learning+something+new+every+day+%E2%9C%A8;Late+night+ideas%2C+big+dreams+%F0%9F%8C%99;Progress%2C+not+perfection."/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=19&pause=1200&color=7B9CCB&center=true&vCenter=true&width=500&lines=Building+dreams+one+commit+at+a+time+%E2%9C%A8;Learning+something+new+every+day+%F0%9F%8C%B7;Discipline+today%2C+freedom+tomorrow+%F0%9F%92%99" />
 </p>
 
 ---
 
-## 🌙 About Me
+## 🌷 A Little About Me
 
-Hey! I'm **Jahnavi**, a Computer Science student passionate about technology, creativity and problem-solving.
+Hello! I'm **Jahnavi**, a Computer Science student who loves learning, creating and exploring the world of technology.
 
 - 🎓 B.Tech Computer Science Student
 - 💻 Interested in Full Stack Development
 - 🤖 Exploring Artificial Intelligence
-- 🧠 Learning Data Structures and Algorithms
-- 🌱 Building projects and learning new technologies
+- 🧠 Learning DSA and problem-solving
+- 🌱 Growing through projects and new experiences
 - 📍 Hyderabad, India
 
-> "Little steps every day lead to big changes." ✨
+> ✨ Same human, brighter days ahead.  
+> One step at a time, one commit at a time.
 
 ---
 
-## 🖥️ My Digital Workspace
+## 💻 My Tech Toolbox
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=jahnavi-mogarala&mode=dark&v=2026-12-15" width="100%" alt="My developer workspace"/>
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,c,php&theme=light"/>
 </p>
 
----
+**Frontend**
 
-## ⚙️ Tech Stack
-
-### Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,c,php&theme=dark"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=light"/>
 </p>
 
-### Frontend Development
+**Backend & Database**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb,sqlite&theme=light"/>
 </p>
 
-### Backend & Databases
+**Tools**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb,sqlite&theme=dark"/>
-</p>
-
-### Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vite&theme=dark"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker&theme=light"/>
 </p>
 
 ---
 
-## 💻 Featured Projects
+## ✨ Things I've Built
 
 | Project | Description |
 |---|---|
-| 🎓 [Personal Portfolio](https://github.com/Jahnavi-Mogarala/Jahnavi-Portfolio) | My personal developer portfolio |
-| 📝 [JKUAD Assignment Portal](https://github.com/Jahnavi-Mogarala/JKUAD-ONLINE-ASSIGNMENT-SYSTEM-DBMS) | Online assignment management |
-| 🎟️ [Ticket Booking System](https://github.com/Jahnavi-Mogarala/Ticket-Booking-System) | Ticket booking application |
+| 🎓 [Portfolio](https://github.com/Jahnavi-Mogarala/Jahnavi-Portfolio) | My personal portfolio |
+| 📝 [JKUAD Assignment Portal](https://github.com/Jahnavi-Mogarala/JKUAD-ONLINE-ASSIGNMENT-SYSTEM-DBMS) | Assignment management system |
+| 🎟️ [Ticket Booking System](https://github.com/Jahnavi-Mogarala/Ticket-Booking-System) | Ticket booking project |
 | 🤖 [AI Recruitment Intelligence](https://github.com/Jahnavi-Mogarala/AI-Recruitment-Intelligence-Platform) | AI-based recruitment project |
-| 🧠 [AI Interview Coach](https://github.com/Jahnavi-Mogarala/AI-Interview-Coach) | AI-powered interview preparation |
+| 🧠 [AI Interview Coach](https://github.com/Jahnavi-Mogarala/AI-Interview-Coach) | Interview preparation project |
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 My GitHub Garden
 
 <p align="center">
-  <img width="49%" src="https://www.gitskins.com/api/section/stats?username=jahnavi-mogarala&theme=github-dark&mode=dark" alt="GitHub statistics"/>
-  <img width="49%" src="https://streak-stats.demolab.com/?user=Jahnavi-Mogarala&theme=nightowl&hide_border=true" alt="GitHub streak"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Jahnavi-Mogarala&show_icons=true&theme=default&title_color=6686B5&icon_color=6686B5&text_color=53657D&bg_color=FFFDF7&hide_border=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jahnavi-Mogarala&theme=default&background=FFFDF7&ring=6686B5&fire=E9A2A2&currStreakLabel=6686B5&hide_border=true"/>
 </p>
 
-### 🌐 Most Used Languages
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=jahnavi-mogarala&theme=github-dark&mode=dark" width="75%" alt="Language statistics"/>
+  <img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahnavi-Mogarala&layout=compact&theme=default&title_color=6686B5&text_color=53657D&bg_color=FFFDF7&hide_border=true"/>
 </p>
 
-### ⭐ Contribution Activity
+---
+
+## 🧸 A Little Reminder
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=jahnavi-mogarala&theme=github-dark&mode=dark" width="100%" alt="Contribution heatmap"/>
+  <img src="https://placehold.co/600x180/FFF0E8/39536D?text=Discipline+Today%2C+Freedom+Tomorrow&font=playfair-display" width="90%" alt="Discipline today, freedom tomorrow"/>
+</p>
+
+<p align="center">
+  ☁️ Progress, not perfection.<br/>
+  🌷 Small steps still count.<br/>
+  💙 Focus on becoming better than yesterday.<br/>
+  ⭐ One day, all these late nights will pay off.
 </p>
 
 ---
 
 ## ☕ Beyond the Screen
 
-- 📚 Learning and exploring new concepts
+- 📖 Learning something new
 - 🎧 Music and creative inspiration
-- ☕ Coffee and late-night coding
-- 📝 Planning goals and organizing ideas
-- 🌌 Finding inspiration in little things
+- 🌿 Taking breaks and recharging
+- ✏️ Planning, dreaming and setting goals
+- 💻 Turning ideas into reality
 
 ---
 
-## 🕯️ Notes to Self
-
-<p align="center">
-  <b>DISCIPLINE TODAY, FREEDOM TOMORROW.</b>
-</p>
-
-<p align="center">
-  ☁️ Progress, not perfection.<br/>
-  ⭐ Small steps still count.<br/>
-  📖 Trust the process.<br/>
-  ☕ It's okay to have slow days.<br/>
-  💻 One day, all these late nights will pay off.
-</p>
-
----
-
-## 🌐 Connect With Me
+## 💌 Find Me Here
 
 <p align="center">
   <a href="https://github.com/Jahnavi-Mogarala">
-    <img src="https://img.shields.io/badge/GitHub-17263C?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-263B57?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/mogarala-jahnavi-511b77257">
-    <img src="https://img.shields.io/badge/LinkedIn-526B82?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-6686B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://jahnavi-mogarala.github.io/Jahnavi-Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-A58B70?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-D9A0A0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://x.com/MogaralaJahnavi">
     <img src="https://img.shields.io/badge/X-263B57?style=for-the-badge&logo=x&logoColor=white"/>
   </a>
 </p>
 
-<p align="center">
-  <i>"Stay curious. Keep building. Take your time."</i>
-</p>
+---
 
 <p align="center">
-  ☾ ✦ Made with coffee, curiosity and code. ✦ ☾
+  <i>"Good ideas happen offline. Great things happen when you bring them to life."</i>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B2D,50:344D68,100:9B8064&height=100&section=footer"/>
-</p>**
+<h3 align="center">Thanks for stopping by! 🌷</h3>
+
+<p align="center">Made with ♡, coffee and countless lines of code.</p>
